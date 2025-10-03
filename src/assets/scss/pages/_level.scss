@@ -1,0 +1,26 @@
+.level {
+  background: linear-gradient(#1a227ee7),
+    url(../../img/level-bg.png) center/cover;
+  height: 100vh;
+  .container {
+    .row {
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      .title {
+        font-size: 40px;
+        color: #b61601;
+        margin: 30px 0;
+        font-weight: 900;
+        font-family: "Courier New", Courier, monospace;
+        text-shadow: 8px 7px 8px #00000080;
+      }
+      .levelBoxs {
+        display: flex;
+        width: 100%;
+        gap: 20px;
+        flex-wrap: wrap;
+      }
+    }
+  }
+}

@@ -1,0 +1,13 @@
+@use "./base";
+
+// components
+@use "./components/loading";
+@use "./components/levelBox.scss";
+@use "./components/footer";
+@use "./components/level1";
+@use "./components/gameHeader";
+@use "./components/gameOver";
+// pages
+
+@use "./pages/home";
+@use "./pages/level";

@@ -1,0 +1,25 @@
+.footer {
+  position: relative;
+  z-index: 999;
+  .container {
+    .row {
+      justify-content: space-between;
+      .map {
+        color: #fff;
+        font-size: 18px;
+      }
+      .me {
+        color: #fff;
+        font-size: 18px;
+      }
+      .restat {
+        padding: 5px;
+      }
+    }
+  }
+  background-color: #000;
+  height: 60px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}

@@ -1,0 +1,19 @@
+.levelBox {
+  border: 1px solid #000;
+  padding: 20px;
+  height: 90px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  cursor: pointer;
+  background-color: #d9d9bf;
+  border-radius: 5px;
+  color: rgb(173, 8, 8);
+  font-size: 20px;
+  &:active {
+    transform: scale(0.8);
+  }
+  &:hover {
+    transform: scale(1.1);
+  }
+}
